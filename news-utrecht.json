@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-18T10:30:34.207Z",
+ "updated": "2026-12-18T16:29:03.243Z",
  "a": [
+  {
+   "title": "US doughnut chain Krispy Kreme set for Dutch debut",
+   "link": "https://www.dutchnews.nl/2026/12/us-doughnut-chain-krispy-kreme-set-for-dutch-debut/"
+  },
+  {
+   "title": "Podcast: The So Long And Thanks For All The Ophef Edition",
+   "link": "https://www.dutchnews.nl/2026/12/podcast-the-so-long-and-thanks-for-all-the-ophef-edition/"
+  },
+  {
+   "title": "First Christmas supermoon in over a century set to rise",
+   "link": "https://www.dutchnews.nl/2026/12/first-christmas-supermoon-in-over-a-century-set-to-rise/"
+  },
+  {
+   "title": "Need some last minute gifts? Go to the bookstore",
+   "link": "https://www.dutchnews.nl/2026/12/need-some-last-minute-gifts-go-to-the-bookstore/"
+  },
+  {
+   "title": "State hackers suspected of stealing TU Delft lab research data",
+   "link": "https://www.dutchnews.nl/2026/12/state-hackers-suspected-of-stealing-tu-delft-lab-research-data/"
+  },
+  {
+   "title": "Dutch economy grows faster than expected despite high inflation",
+   "link": "https://www.dutchnews.nl/2026/12/dutch-economy-grows-faster-than-expected-despite-high-inflation/"
+  },
+  {
+   "title": "Breda mast used for first Dutch test of future 6G band",
+   "link": "https://www.dutchnews.nl/2026/12/breda-mast-used-for-first-dutch-test-of-future-6g-band/"
+  },
+  {
+   "title": "Dredging firm Boskalis leaves NL after 116 years",
+   "link": "https://www.dutchnews.nl/2026/12/dredging-firm-boskalis-leaves-nl-after-116-years/"
+  },
   {
    "title": "Self-employed incomes up 22% since 2011, CBS says",
    "link": "https://www.dutchnews.nl/2026/12/self-employed-incomes-up-22-since-2011-cbs-says/"
@@ -8,44 +40,32 @@
   {
    "title": "Dutch ID cards to stop showing holder’s sex from 2030",
    "link": "https://www.dutchnews.nl/2026/12/dutch-id-cards-to-stop-showing-holders-sex-from-2030/"
-  },
-  {
-   "title": "Hacking data breaches hit 500 a week, privacy watchdog AP says",
-   "link": "https://www.dutchnews.nl/2026/12/hacking-data-breaches-hit-500-a-week-privacy-watchdog-ap-says/"
-  },
-  {
-   "title": "Van Weel scorns Sierra Leone president’s \"excuse\" over Bolle Jos",
-   "link": "https://www.dutchnews.nl/2026/12/van-weel-scorns-sierra-leone-presidents-excuse-over-bolle-jos/"
-  },
-  {
-   "title": "Dutch tax helpline to switch to US cloud from 2028",
-   "link": "https://www.dutchnews.nl/2026/12/dutch-tax-helpline-to-switch-to-us-cloud-from-2028/"
-  },
-  {
-   "title": "\"Almost free\" childcare bill leaves lowest earners worse off",
-   "link": "https://www.dutchnews.nl/2026/12/almost-free-childcare-bill-leaves-lowest-earners-worse-off/"
-  },
-  {
-   "title": "Yeşilgöz dismisses Russian “warmongering” claims",
-   "link": "https://www.dutchnews.nl/2026/12/yesilgoz-dismisses-russian-warmongering-claims/"
-  },
-  {
-   "title": "Former minister Adriaansens wins vote to lead VVD in Senate",
-   "link": "https://www.dutchnews.nl/2026/12/former-minister-adriaansens-wins-vote-to-lead-vvd-in-senate/"
-  },
-  {
-   "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo",
-   "link": "https://www.dutchnews.nl/2026/12/almost-150000-hit-in-latest-data-leak-through-vodafoneziggo/"
-  },
-  {
-   "title": "Erasmus shooter given 30 years and treatment order on appeal",
-   "link": "https://www.dutchnews.nl/2026/12/erasmus-shooter-given-30-years-and-treatment-order-on-appeal/"
   }
  ],
  "b": [
   {
-   "title": "Politiehelikopter en drone zoeken naar vermiste bij Nedereindse Plas",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134185/politiehelikopter-en-drone-zoeken-naar-vermiste-bij-nedereindse-plas"
+   "title": "File op A28 richting Amersfoort na ongeval",
+   "link": "https://www.rtvutrecht.nl/nieuws/4134394/file-op-a28-richting-amersfoort-na-ongeval"
+  },
+  {
+   "title": "Ook dit weekend kunnen minima niet met de U-Pas naar het theater of het zwembad",
+   "link": "https://www.rtvutrecht.nl/nieuws/4133289/ook-dit-weekend-kunnen-minima-niet-met-de-u-pas-naar-het-theater-of-het-zwembad"
+  },
+  {
+   "title": "Misstanden bij SRO leiden tot aangifte, vertrekkende commissaris scheldt wethouders uit",
+   "link": "https://www.rtvutrecht.nl/nieuws/4134252/misstanden-bij-sro-leiden-tot-aangifte-vertrekkende-commissaris-scheldt-wethouders-uit"
+  },
+  {
+   "title": "Nel (84), geliefd gezicht van Utrecht Pride, overleden",
+   "link": "https://www.rtvutrecht.nl/nieuws/4134280/nel-84-geliefd-gezicht-van-utrecht-pride-overleden"
+  },
+  {
+   "title": "Decathlon komt naar Cityplaza: Nieuwegein krijgt grote sportwinkel van 3.700 vierkante meter",
+   "link": "https://www.rtvutrecht.nl/nieuws/4134163/decathlon-komt-naar-cityplaza-nieuwegein-krijgt-grote-sportwinkel-van-3700-vierkante-meter"
+  },
+  {
+   "title": "Fietser (20) gewond bij aanrijding in Veenendaal",
+   "link": "https://www.rtvutrecht.nl/nieuws/4134207/fietser-20-gewond-bij-aanrijding-in-veenendaal"
   },
   {
    "title": "112-nieuws: Vijf keer drugs bij controle | Gepakt met vuurwerk",
@@ -68,28 +88,8 @@
    "link": "https://www.rtvutrecht.nl/nieuws/4133120/na-de-rellen-is-alle-schade-aan-het-gemeentehuis-gerepareerd-maar-de-kosten-lopen-in-de-tonnen"
   },
   {
-   "title": "Na dodelijk ongeluk van een vriend start Zinzi (12) een petitie voor veiliger kruispunt",
-   "link": "https://www.rtvutrecht.nl/nieuws/4132884/na-dodelijk-ongeluk-van-een-vriend-start-zinzi-12-een-petitie-voor-veiliger-kruispunt"
-  },
-  {
-   "title": "Gemeenteraad stemt in met opvanglocaties De Bilt, nu verder onderzoek",
-   "link": "https://www.rtvutrecht.nl/nieuws/4132471/gemeenteraad-stemt-in-met-opvanglocaties-de-bilt-nu-verder-onderzoek"
-  },
-  {
-   "title": "Feestelijke vergadering in Utrecht luidt 6 extra jaren in voor Dijksma als burgemeester",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134034/feestelijke-vergadering-in-utrecht-luidt-6-extra-jaren-in-voor-dijksma-als-burgemeester"
-  },
-  {
-   "title": "Noodopvang verdwijnt uit IJsselstein, plannen voor asielopvang nog onduidelijk",
-   "link": "https://www.rtvutrecht.nl/nieuws/4133998/noodopvang-verdwijnt-uit-ijsselstein-plannen-voor-asielopvang-nog-onduidelijk"
-  },
-  {
-   "title": "Gemeente Baarn na 5 jaar weer nieuwe straatnamen",
-   "link": "https://www.rtvutrecht.nl/nieuws/4133927/gemeente-baarn-na-5-jaar-weer-nieuwe-straatnamen"
-  },
-  {
-   "title": "Voetganger overleden na aanrijding in Ameide",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134028/voetganger-overleden-na-aanrijding-in-ameide"
+   "title": "Zinzi (12) verloor haar vriend Edo bij ongeluk en strijdt nu voor veiliger kruispunt",
+   "link": "https://www.rtvutrecht.nl/nieuws/4132884/zinzi-12-verloor-haar-vriend-edo-bij-ongeluk-en-strijdt-nu-voor-veiliger-kruispunt"
   }
  ]
 }
