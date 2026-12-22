@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-22T04:13:48.027Z",
+ "updated": "2026-12-22T11:35:50.689Z",
  "a": [
+  {
+   "title": "House prices see smallest annual rise in almost three years",
+   "link": "https://www.dutchnews.nl/2026/12/house-prices-see-smallest-annual-rise-in-almost-three-years/"
+  },
+  {
+   "title": "Double tax, double trouble? Foreign assets and the 2027 change",
+   "link": "https://www.dutchnews.nl/2026/12/double-tax-double-trouble-foreign-assets-and-the-2027-change/"
+  },
+  {
+   "title": "2026, year of the hack: Police say they can no longer keep up",
+   "link": "https://www.dutchnews.nl/2026/12/2026-year-of-the-hack-police-say-they-can-no-longer-keep-up/"
+  },
+  {
+   "title": "Six jailed up to 20 years for plot to kill Iranian journalist",
+   "link": "https://www.dutchnews.nl/2026/12/six-jailed-up-to-20-years-for-plot-to-kill-iranian-journalist/"
+  },
   {
    "title": "Jetten slams US chip bill as Congress backs ASML curbs",
    "link": "https://www.dutchnews.nl/2026/12/jetten-slams-us-chip-bill-as-congress-backs-asml-curbs/"
@@ -24,72 +40,56 @@
   {
    "title": "PSV top at Christmas as Feyenoord’s slump continues",
    "link": "https://www.dutchnews.nl/2026/12/psv-top-at-christmas-as-feyenoords-slump-continues/"
-  },
-  {
-   "title": "Minister rules out limits on bright bike lights",
-   "link": "https://www.dutchnews.nl/2026/12/minister-rules-out-limits-on-bright-bike-lights/"
-  },
-  {
-   "title": "Maastricht to get new memorial for Black American WW2 soldiers",
-   "link": "https://www.dutchnews.nl/2026/12/maastricht-to-get-new-memorial-for-black-american-ww2-soldiers/"
-  },
-  {
-   "title": "Eurostar hit by cyberattack: watch out for phishing",
-   "link": "https://www.dutchnews.nl/2026/12/eurostar-hit-by-cyberattack-watch-out-for-phishing/"
-  },
-  {
-   "title": "Dreams of a white Christmas melt as the rain moves in",
-   "link": "https://www.dutchnews.nl/2026/12/dreams-of-a-white-christmas-melt-as-the-rain-moves-in/"
   }
  ],
  "b": [
   {
+   "title": "Mario moest zijn trouwe maatje na 19 jaar laten inslapen: 'Het gemis is er nog steeds'",
+   "link": "https://www.rtvutrecht.nl/nieuws/4130995/mario-moest-zijn-trouwe-maatje-na-19-jaar-laten-inslapen-het-gemis-is-er-nog-steeds"
+  },
+  {
+   "title": "Zwembad dicht, maar 60-jarig jubileum De Haaien valt niet in het water",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135332/zwembad-dicht-maar-60-jarig-jubileum-de-haaien-valt-niet-in-het-water"
+  },
+  {
+   "title": "Frustratie op stadhuis Amersfoort over gebouwenbeheerder SRO: 'Wij hebben nauwelijks informatie'",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135066/frustratie-op-stadhuis-amersfoort-over-gebouwenbeheerder-sro-wij-hebben-nauwelijks-informatie"
+  },
+  {
+   "title": "FC Utrecht hakt knoop door: Otten maakt seizoen af als hoofdtrainer",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135337/fc-utrecht-hakt-knoop-door-otten-maakt-seizoen-af-als-hoofdtrainer"
+  },
+  {
+   "title": "112-nieuws: Flinke schade bij ongeluk Leusden | Automobilist rijdt met teveel alcohol op",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135295/112-nieuws-flinke-schade-bij-ongeluk-leusden-automobilist-rijdt-met-teveel-alcohol-op"
+  },
+  {
+   "title": "Auto flink beschadigd na ongeluk",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135297/auto-flink-beschadigd-na-ongeluk"
+  },
+  {
+   "title": "Man met wapen overvalt tankstation in Maarssen, politie nog altijd op zoek",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135292/man-met-wapen-overvalt-tankstation-in-maarssen-politie-nog-altijd-op-zoek"
+  },
+  {
+   "title": "Tandartsen druk met patiënten die nog voor het nieuwe jaar een afspraak willen",
+   "link": "https://www.rtvutrecht.nl/nieuws/4134333/tandartsen-druk-met-patienten-die-nog-voor-het-nieuwe-jaar-een-afspraak-willen"
+  },
+  {
+   "title": "2 jaar angst en verdriet: verdachte Utrechtse bangalijsten hoort uitspraak",
+   "link": "https://www.rtvutrecht.nl/nieuws/4134968/2-jaar-angst-en-verdriet-verdachte-utrechtse-bangalijsten-hoort-uitspraak"
+  },
+  {
+   "title": "Vijfheerenlanden voert ja-ja-sticker in",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135061/vijfheerenlanden-voert-ja-ja-sticker-in"
+  },
+  {
+   "title": "Inbrekers slaan toe op sportpark in Soest, sportclub wil nieuw alarmsysteem",
+   "link": "https://www.rtvutrecht.nl/nieuws/4135159/inbrekers-slaan-toe-op-sportpark-in-soest-sportclub-wil-nieuw-alarmsysteem"
+  },
+  {
    "title": "Overlastgevende jongeren? 'Grenzen stellen is niet zielig'",
    "link": "https://www.rtvutrecht.nl/nieuws/4135091/overlastgevende-jongeren-grenzen-stellen-is-niet-zielig"
-  },
-  {
-   "title": "Politiebureau Paardenveld in Utrecht ontruimd wegens verdacht pakketje",
-   "link": "https://www.rtvutrecht.nl/nieuws/4135161/politiebureau-paardenveld-in-utrecht-ontruimd-wegens-verdacht-pakketje"
-  },
-  {
-   "title": "Tijdelijke opnamestop bij revalidatiecentrum in Utrecht",
-   "link": "https://www.rtvutrecht.nl/nieuws/4135064/tijdelijke-opnamestop-bij-revalidatiecentrum-in-utrecht"
-  },
-  {
-   "title": "Man belt talloze keren voor niets met 112: 'Ik was superangstig'",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134918/man-belt-talloze-keren-voor-niets-met-112-ik-was-superangstig"
-  },
-  {
-   "title": "Koudweeropvang in Utrecht ook open op kerstavond",
-   "link": "https://www.rtvutrecht.nl/nieuws/4135003/koudweeropvang-in-utrecht-ook-open-op-kerstavond"
-  },
-  {
-   "title": "Veroordeelde rij-instructeur opnieuw verdacht van verkrachting",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134910/veroordeelde-rij-instructeur-opnieuw-verdacht-van-verkrachting"
-  },
-  {
-   "title": "ProRail wil meer camera's op stations en denkt aan AI",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134921/prorail-wil-meer-cameras-op-stations-en-denkt-aan-ai"
-  },
-  {
-   "title": "Roltrappen blijven voorlopig nog wel even uit na incidenten met gewonden",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134283/roltrappen-blijven-voorlopig-nog-wel-even-uit-na-incidenten-met-gewonden"
-  },
-  {
-   "title": "Dichte mist in de provincie: KNMI geeft code geel af",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134891/dichte-mist-in-de-provincie-knmi-geeft-code-geel-af"
-  },
-  {
-   "title": "Bijrijder vlucht voor politie op A2, springt over sloot en gooit drugs weg",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134754/bijrijder-vlucht-voor-politie-op-a2-springt-over-sloot-en-gooit-drugs-weg"
-  },
-  {
-   "title": "Dronken man valt reizigers lastig op station Utrecht Centraal",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134869/dronken-man-valt-reizigers-lastig-op-station-utrecht-centraal"
-  },
-  {
-   "title": "Academiegebouw sluit deuren voor grote verbouwing: verhuizing begint komende week",
-   "link": "https://www.rtvutrecht.nl/nieuws/4134214/academiegebouw-sluit-deuren-voor-grote-verbouwing-verhuizing-begint-komende-week"
   }
  ]
 }
